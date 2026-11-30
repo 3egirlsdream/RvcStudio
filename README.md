@@ -4,7 +4,7 @@
 
 # RVC Studio
 
-**面向 Windows 和 NVIDIA RTX 的本地实时变声工作台**
+**面向 Windows 和 NVIDIA RTX 的本地实时 AI 变声器**
 
 [下载 Windows 版](https://github.com/3egirlsdream/RvcStudio/releases/latest) · [产品官网与音色试听](https://3egirlsdream.github.io/RvcStudio/) · [界面预览](#界面预览) · [反馈问题](https://github.com/3egirlsdream/RvcStudio/issues)
 
